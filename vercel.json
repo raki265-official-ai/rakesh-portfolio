@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/certificates/:file",
+      "destination": "/Certificates/certificates/:file"
+    }
+  ]
+}
